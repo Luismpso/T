@@ -1,0 +1,10 @@
+# intermediate files, API cache, full texts and database exports are not versioned
+work/
+raw_searches/
+papers/
+*.pdf
+*.ris
+*.bib
+__pycache__/
+*.pyc
+.DS_Store
